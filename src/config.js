@@ -28,7 +28,7 @@ export const business = {
     'Lucknow, Uttar Pradesh 226012',
   ],
   plusCode: 'QVRV+FX Lucknow, Uttar Pradesh',
-  mapsLink: 'https://maps.app.goo.gl/r3HBPY6y6jq3J1EJ6',
+  mapsLink: 'https://maps.app.goo.gl/5RaPKrb2BbZ4j3Ms5?g_st=ac',
   mapEmbed: 'https://www.google.com/maps?q=26.7912468,80.894976&hl=en&z=16&output=embed',
   rating: 4.9,
   reviewCount: 60,

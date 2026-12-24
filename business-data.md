@@ -119,7 +119,7 @@ Gathered: 2026-12-23. Items marked **VERIFY** need owner confirmation.
 | Address | Gate no 1, L-D 85, 86, Sector D, Kanpur Rd, near CMS, Krishna Nagar, Lucknow, Uttar Pradesh 226012 |
 | Plus code | QVRV+FX Lucknow, Uttar Pradesh |
 | Coordinates | 26.7912468, 80.894976 |
-| Google Maps | https://maps.app.goo.gl/r3HBPY6y6jq3J1EJ6 |
+| Google Maps | https://maps.app.goo.gl/5RaPKrb2BbZ4j3Ms5?g_st=ac |
 | Website | None on the Google listing |
 | Hours | Not shown on the Google listing — **VERIFY** |
 | Instagram / Facebook / YouTube | Not found — **VERIFY** |
