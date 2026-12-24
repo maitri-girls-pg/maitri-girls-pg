@@ -314,5 +314,6 @@ export const photos = Object.entries(photoModules)
       .replace(/^\d+[-_ ]*/, '')
       .replace(/[-_]+/g, ' ')
       .replace(/\b\w/g, (c) => c.toUpperCase())
+      .replace(/\bAc\b/g, 'AC')
     return { url, caption, alt: `Maitri Girls PG – ${caption}` }
   })

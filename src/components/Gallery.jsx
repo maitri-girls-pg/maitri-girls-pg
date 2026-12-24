@@ -1,7 +1,11 @@
+import { useState } from 'react'
 import { photos, whatsappLink } from '../config.js'
 import { Icon } from './Icons.jsx'
+import PhotoLightbox from './PhotoLightbox.jsx'
 
 export default function Gallery() {
+  const [active, setActive] = useState(null)
+
   return (
     <section id="gallery" className="section section-white">
       <div className="container">
@@ -15,14 +19,32 @@ export default function Gallery() {
         </div>
 
         {photos.length > 0 ? (
-          <div className="gallery-grid">
-            {photos.map((photo) => (
-              <figure className="gallery-item" key={photo.url}>
-                <img src={photo.url} alt={photo.alt} loading="lazy" />
-                <figcaption>{photo.caption}</figcaption>
-              </figure>
-            ))}
-          </div>
+          <>
+            <p className="gallery-tip">
+              <Icon name="zoom" />
+              Click or tap any photo to zoom in. Drag to move around the photo.
+            </p>
+            <div className="gallery-grid">
+              {photos.map((photo, index) => (
+                <button
+                  type="button"
+                  className="gallery-item"
+                  key={photo.url}
+                  onClick={() => setActive(index)}
+                  aria-label={`Zoom photo: ${photo.caption}`}
+                >
+                  <span className="gallery-media">
+                    <img src={photo.url} alt={photo.alt} loading="lazy" decoding="async" />
+                    <span className="gallery-zoom" aria-hidden="true">
+                      <Icon name="zoom" />
+                      Zoom
+                    </span>
+                  </span>
+                  <span className="gallery-caption">{photo.caption}</span>
+                </button>
+              ))}
+            </div>
+          </>
         ) : (
           <div className="gallery-empty">
             <span className="empty-icon">
@@ -48,6 +70,15 @@ export default function Gallery() {
           </div>
         )}
       </div>
+
+      {active !== null && (
+        <PhotoLightbox
+          photos={photos}
+          index={active}
+          onClose={() => setActive(null)}
+          onIndexChange={setActive}
+        />
+      )}
     </section>
   )
 }
