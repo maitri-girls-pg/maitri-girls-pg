@@ -13,8 +13,8 @@ export default function Gallery() {
           <span className="eyebrow">Photo tour</span>
           <h2>Inside Maitri Girls PG</h2>
           <p className="lead">
-            Real photos of the rooms, kitchen, dining area and food. No filters, no stock
-            pictures.
+            Real photos of the rooms, shared kitchen, bathrooms and washbasin area. No
+            filters, no stock pictures.
           </p>
         </div>
 
@@ -52,7 +52,7 @@ export default function Gallery() {
             </span>
             <h3>Photos are coming soon</h3>
             <p>
-              We are adding real photos of our rooms, kitchen and food here. Want to see the
+              We are adding real photos of our rooms, kitchen and washrooms here. Want to see the
               rooms right now? WhatsApp us and we will send current photos and a live video
               tour.
             </p>

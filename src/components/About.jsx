@@ -45,8 +45,8 @@ export default function About() {
               <h2>A home away from home for girls in Lucknow</h2>
             </div>
             <p>
-              Maitri Girls PG is a girls-only paying guest home in Sector D, Krishna Nagar,
-              near CMS on Kanpur Road. We have {business.beds} beds across double, triple and
+              Maitri Girls PG is a girls-only paying guest home in LDA Colony, Sector D,
+              near Krishna Nagar Metro Station. We have {business.beds} beds across double, triple and
               four sharing rooms, and we have been running for {business.years} years.
             </p>
             <p>

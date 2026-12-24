@@ -21,11 +21,11 @@ export const business = {
     note: 'Calls',
   },
   address:
-    'Gate no 1, L-D 85, 86, Sector D, Kanpur Rd, near CMS, Krishna Nagar, Lucknow, Uttar Pradesh 226012',
+    'L-D 85, 86, Sector D, LDA Colony, near Krishna Nagar Metro Station, Lucknow, Uttar Pradesh 226012',
   addressLines: [
-    'Gate no 1, L-D 85, 86, Sector D',
-    'Kanpur Road, near CMS',
-    'Krishna Nagar, Lucknow, Uttar Pradesh 226012',
+    'L-D 85, 86, Sector D, LDA Colony',
+    'Near Krishna Nagar Metro Station',
+    'Lucknow, Uttar Pradesh 226012',
   ],
   plusCode: 'QVRV+FX Lucknow, Uttar Pradesh',
   mapsLink: 'https://maps.app.goo.gl/r3HBPY6y6jq3J1EJ6',
