@@ -38,7 +38,11 @@ export const business = {
   gateClose: '8:30 PM',
   // Paste the YouTube video ID here (the part after "v=" or "youtu.be/")
   // and the video tour section will play that video. Example: "dQw4w9WgXcQ"
+  // When this is empty, the site plays the local file below instead.
   youtubeVideoId: '',
+  // Local video tour file kept in /public. Leave empty to hide the video.
+  videoFile: 'video-tour.mp4',
+  videoLength: '26 sec',
 }
 
 export const defaultWhatsAppText =

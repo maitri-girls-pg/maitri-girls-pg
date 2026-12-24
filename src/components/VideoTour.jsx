@@ -5,6 +5,7 @@ import { Icon } from './Icons.jsx'
 export default function VideoTour() {
   const [playing, setPlaying] = useState(false)
   const videoId = business.youtubeVideoId
+  const localVideo = business.videoFile ? asset(business.videoFile) : ''
 
   return (
     <section id="video" className="section section-dark">
@@ -32,29 +33,38 @@ export default function VideoTour() {
         </div>
 
         <div className="video-frame">
-          {videoId ? (
-            playing ? (
-              <iframe
-                className="video-iframe"
-                src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
-                title={`${business.name} video tour`}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-              />
-            ) : (
-              <button
-                type="button"
-                className="video-poster"
-                onClick={() => setPlaying(true)}
-                aria-label="Play the Maitri Girls PG video tour on YouTube"
-              >
-                <img src={asset('logo.webp')} alt="" className="video-poster-logo" />
-                <span className="video-play">
-                  <Icon name="play" />
-                </span>
-                <span className="video-poster-text">Play video tour</span>
-              </button>
-            )
+          {playing && videoId ? (
+            <iframe
+              className="video-iframe"
+              src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
+              title={`${business.name} video tour`}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+            />
+          ) : playing && localVideo ? (
+            <video
+              className="video-el"
+              src={localVideo}
+              title={`${business.name} video tour`}
+              controls
+              autoPlay
+              playsInline
+            />
+          ) : videoId || localVideo ? (
+            <button
+              type="button"
+              className="video-poster"
+              onClick={() => setPlaying(true)}
+              aria-label="Play the Maitri Girls PG video tour"
+            >
+              <img src={asset('logo.webp')} alt="" className="video-poster-logo" />
+              <span className="video-play">
+                <Icon name="play" />
+              </span>
+              <span className="video-poster-text">
+                Play video tour{business.videoLength ? ` · ${business.videoLength}` : ''}
+              </span>
+            </button>
           ) : (
             <div className="video-empty">
               <span className="video-play video-play-static" aria-hidden="true">
