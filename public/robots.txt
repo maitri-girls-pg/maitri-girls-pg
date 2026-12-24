@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abbinendra.github.io/maitri-girls-pg/sitemap.xml
+Sitemap: https://maitri-girls-pg.github.io/maitri-girls-pg/sitemap.xml

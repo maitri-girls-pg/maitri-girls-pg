@@ -27,7 +27,7 @@ This helps Google trust the details and show the PG in search.
 
 **Google Maps link:** https://maps.app.goo.gl/5RaPKrb2BbZ4j3Ms5?g_st=ac
 
-**Website:** https://abbinendra.github.io/maitri-girls-pg/
+**Website:** https://maitri-girls-pg.github.io/maitri-girls-pg/
 
 **Plus Code:** QVRV+FX Lucknow, Uttar Pradesh
 
@@ -91,7 +91,7 @@ Free basic plans are listed. Some sites also sell paid plans. Skip paid plans at
 
 - Use the exact same name: **Maitri Girls PG**.
 - Use the exact same address and phone number on every site.
-- Use the same website link on every site: https://abbinendra.github.io/maitri-girls-pg/
+- Use the same website link on every site: https://maitri-girls-pg.github.io/maitri-girls-pg/
 - Use real photos only.
 - Do not write "No hidden charges" unless it is true. Electricity is billed separately. Write "No security deposit" instead.
 - Fill the profile fully. Add the logo, 8 to 13 photos, description, prices, hours and categories.
