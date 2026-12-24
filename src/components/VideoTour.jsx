@@ -32,7 +32,7 @@ export default function VideoTour() {
           </div>
         </div>
 
-        <div className="video-frame">
+        <div className={!videoId && localVideo ? 'video-frame portrait' : 'video-frame'}>
           {playing && videoId ? (
             <iframe
               className="video-iframe"
